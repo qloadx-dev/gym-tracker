@@ -1,0 +1,19 @@
+{
+  "name": "Gym Progress Tracker",
+  "short_name": "Gym Tracker",
+  "description": "Offline workout log and progress tracker",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef1f4",
+  "theme_color": "#1f5fd1",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
